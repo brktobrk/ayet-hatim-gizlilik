@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updated": "2026-11-27",
+  "source": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+  "countries": {
+    "TR": {
+      "months": [
+        { "h": "1448-08", "start": "2027-01-09" },
+        { "h": "1448-09", "start": "2027-02-08" },
+        { "h": "1448-10", "start": "2027-03-09" }
+      ]
+    }
+  },
+  "campaign": {
+    "listen_gift": true
+  }
+}
