@@ -76,12 +76,12 @@
 <h2>Gizlilik</h2>
 
 <h3>Kısaca</h3>
-<p>Ayet'i kullanmak için hesap açmazsın, adını ya da e-postanı istemeyiz. Okuman, hatmin, serin ve notların yalnız senin telefonunda durur; biz göremeyiz. Telefonundan yalnız bir işi yapmak için gereken bilgi çıkar ve aşağıda hepsini tek tek yazdık. İbadetine dair hiçbir bilgiyi toplamıyor, saklamıyor, kimseyle paylaşmıyoruz.</p>
+<p>Ayet'i kullanmak için hesap açmazsın, adını ya da e-postanı istemeyiz. Okuman, kendi hatmin, serin ve notların yalnız senin telefonunda durur; biz göremeyiz. Telefonundan yalnız bir işi yapmak için gereken bilgi çıkar ve aşağıda hepsini tek tek yazdık. İbadetine dair bilgi yalnız bir durumda sunucumuza gelir: ortak hatim açar ya da katılırsan, o hatmin bilgileri (aşağıda). Bunun dışında ibadetine dair hiçbir bilgiyi toplamıyor, saklamıyor, kimseyle paylaşmıyoruz.</p>
 
 <h3>Telefonunda kalanlar</h3>
 <p>Bunlar yalnız telefonunda saklanır, bize ya da başka bir sunucuya gönderilmez:</p>
 <ul>
-  <li>Hatim ilerlemen, kaldığın sayfa, geçmiş hatimlerin</li>
+  <li>Hatim ilerlemen, kaldığın sayfa, geçmiş hatimlerin (ortak hatim aşağıda)</li>
   <li>Günün Ayeti ilerlemen, okuduğun ayetler, serin ve istatistiklerin</li>
   <li>Listem, favorilerin, notların ve yer imlerin</li>
   <li>Ayarların (tema, yazı boyutu, meal, kâri, bildirim tercihleri)</li>
@@ -100,21 +100,32 @@
   <li><strong>Çökme raporları:</strong> Uygulama çökerse Android, adın olmadan teknik bir rapor oluşturup Google Play'e iletebilir (telefonunun ayarına bağlı). Biz bu raporları yalnız hataları düzeltmek için toplu hâlde görürüz.</li>
 </ul>
 
+<h3>Ortak hatim</h3>
+<p>Ortak hatim, bağlantıyı bilenlerin 30 cüzü paylaştığı hatimdir. Yalnız ortak hatim açar, katılır ya da bir bağlantısını açarsan aşağıdakiler geçerlidir.</p>
+<ul>
+  <li><strong>Sunucuda duranlar:</strong> Hatim adı, takma adın, aldığın cüzler ve okundu durumu, hatmin dili ve tarihleri. Hatim adını ve takma adları bağlantıyı bilen herkes görür. Bir yakınını anmak için açtığın hatmin adında onun adı olabilir. Gerçek adını yazmak zorunda değilsin.</li>
+  <li><strong>Sınırlar ve kötüye kullanım:</strong> Günlük sınırlar için internet adresinin (IP) ve hatim açarken uygulamanın kurulum kimliğinin tuzlu SHA-256 özeti tutulur; kendileri saklanmaz, özetler ertesi gün silinir. Bir hatmi uygunsuz diye bildirirsen IP adresinin özeti o hatim silinene kadar durur.</li>
+  <li><strong>Anahtarlar:</strong> Cüzün ya da hatmin senin olduğunu gösteren rastgele anahtarlar telefonunda (web'de tarayıcında) durur; sunucuda yalnız özetleri bulunur. Web sayfasından katılırsan tarayıcında yalnız katılımcı anahtarın, son yazdığın takma ad ve kullanım şartlarını kabul ettiğin saklanır.</li>
+  <li><strong>Saklama ve silme:</strong> Hatim açılıştan 40 gün sonra, tamamlanırsa 7 gün sonra kapanır (en geç 47 gün) ve günlük temizlikte silinir. Sunucu sağlayıcımızın otomatik yedeğinde en çok 7 gün daha kalabilir. Açan hatmi istediği an siler; katılan, hatim bitmediyse cüzünü bırakabilir.</li>
+  <li><strong>İşleyen:</strong> Sunucumuz Cloudflare üzerinde çalışır; veritabanı Batı Avrupa'dadır. Cloudflare bu bilgileri bizim adımıza işler.</li>
+  <li><strong>Web sayfasından kurulum:</strong> Ortak hatim sayfasındaki "Uygulamayı yükle" düğmesi hatim kodunu Google Play'e iletir. Uygulama ilk açılışta Play'in kurulum kaynağı bilgisini bir kez okuyup bu kodu arar. Okunan bilgi telefonunda kalır, bize gönderilmez.</li>
+</ul>
+
 <h3>Reklam</h3>
 <p>Şu an uygulamada reklam yok. Reklam gösterme kararı alırsak bu sayfayı ve mağazadaki bilgileri önceden güncelleriz.</p>
 
 <h3>Bildirimler</h3>
-<p>Namaz, Ramazan ve özel gün bildirimleri telefonunda zamanlanır; bunun için hiçbir yere bilgi gönderilmez.</p>
+<p>Namaz, Ramazan ve özel gün bildirimleri telefonunda zamanlanır; bunun için hiçbir yere bilgi gönderilmez. Ortak hatmin tamamlandığını haber vermek için uygulama arada bir hatmin durumunu sunucumuzdan sorar; bu sorguda yalnız hatim kodu gider.</p>
 
 <h3>Çocuklar</h3>
 <p>Ayet her yaştan kullanıcıya uygundur ve kimseden yaş ya da kimlik bilgisi istemez.</p>
 
 <h3>Silme</h3>
-<p>Uygulamayı silmek, telefonundaki tüm Ayet verilerini siler. "Yedekle" ile kaydettiğin dosya ve paylaştığın görseller telefonunda kalır; istersen onları ayrıca silebilirsin. Telefonunda Android yedeklemesi açıksa, uygulamayı yeniden kurduğunda bilgilerin Google yedeğinden geri gelebilir. Bizde senin adına saklanan bir hesap ya da kayıt yoktur. Rehber soruların hakkında bir isteğin olursa bize yaz.</p>
+<p>Uygulamayı silmek, telefonundaki tüm Ayet verilerini siler. "Yedekle" ile kaydettiğin dosya ve paylaştığın görseller telefonunda kalır; istersen onları ayrıca silebilirsin. Telefonunda Android yedeklemesi açıksa, uygulamayı yeniden kurduğunda bilgilerin Google yedeğinden geri gelebilir. Hesap tutmuyoruz. Uygulamayı silmek sunucudaki ortak hatim bilgilerini silmez: önce cüzünü bırak ya da açtığın hatmi sil; yapmazsan yukarıdaki sürede kendiliğinden silinir. Bir ortak hatmin silinmesini istersen hatim kodunu yazıp bize e-posta gönder. Rehber soruların hakkında bir isteğin olursa bize yaz.</p>
 
 <h3>Değişiklikler ve iletişim</h3>
 <p>Bu sayfa değişirse güncelleme tarihini yazarız. Soruların için: <a href="mailto:brktobrk@hotmail.com" dir="ltr">brktobrk@hotmail.com</a></p>
-<p>Son güncelleme: 10 Aralık 2026</p>
+<p>Son güncelleme: 24 Aralık 2026</p>
 <p class="top"><a href="#">↑</a></p>
 </section>
 
@@ -122,12 +133,12 @@
 <h2>Privacy</h2>
 
 <h3>In short</h3>
-<p>You don't need an account to use Ayet, and we don't ask for your name or email. Your reading, your khatm, your streak and your notes stay only on your phone; we can't see them. Information leaves your phone only when it's needed to get something done, and we've listed every case below. We don't collect, store or share anything about your worship with anyone.</p>
+<p>You don't need an account to use Ayet, and we don't ask for your name or email. Your reading, your own khatm, your streak and your notes stay only on your phone; we can't see them. Information leaves your phone only when it's needed to get something done, and we've listed every case below. Information about your worship reaches our server in one case only: if you open or join a shared khatm, the details of that khatm (below). Apart from that, we don't collect, store or share anything about your worship with anyone.</p>
 
 <h3>What stays on your phone</h3>
 <p>These are kept only on your phone. They aren't sent to us or to any other server:</p>
 <ul>
-  <li>Your khatm progress, the page you're on and your past khatms</li>
+  <li>Your khatm progress, the page you're on and your past khatms (shared khatm below)</li>
   <li>Your Verse of the Day progress, the verses you've read, your streak and your stats</li>
   <li>My list, your favorites, notes and bookmarks</li>
   <li>Your settings (theme, text size, translation, reciter, notification choices)</li>
@@ -146,21 +157,32 @@
   <li><strong>Crash reports:</strong> If the app crashes, Android may create a technical report without your name and send it to Google Play (depending on your phone's settings). We see these reports only in aggregate, and only to fix bugs.</li>
 </ul>
 
+<h3>Shared khatm</h3>
+<p>A shared khatm is one whose 30 juz are divided among the people who have its link. The following applies only if you open or join a shared khatm, or open its link.</p>
+<ul>
+  <li><strong>Kept on the server:</strong> The khatm name, your nickname, the juz you took and whether they are read, and the khatm's language and dates. Anyone with the link can see the khatm name and the nicknames. If you open a khatm in memory of someone, its name may contain that person's name. You don't have to use your real name.</li>
+  <li><strong>Limits and abuse:</strong> For daily limits we keep a salted SHA-256 hash of your internet (IP) address and, when you open a khatm, of the app's installation ID. The address and ID themselves aren't stored, and these hashes are deleted the next day. If you report a khatm as inappropriate, a hash of your IP address stays until that khatm is deleted.</li>
+  <li><strong>Keys:</strong> Random keys that show a juz or a khatm is yours are kept on your phone (on the web, in your browser); the server holds only their hashes. If you join from the web page, your browser keeps only your participant key, the last nickname you typed and the fact that you accepted the terms of use.</li>
+  <li><strong>Retention and deletion:</strong> A khatm closes 40 days after it is opened, or 7 days after it is completed (47 days at most), and is deleted in the daily cleanup. It may remain up to 7 more days in our server provider's automatic backup. The person who opened it can delete it at any time; a participant can release a juz while the khatm isn't finished.</li>
+  <li><strong>Processor:</strong> Our server runs on Cloudflare; the database is in Western Europe. Cloudflare processes this information on our behalf.</li>
+  <li><strong>Installing from the web page:</strong> The "Get the app" button on the shared khatm page passes the khatm code to Google Play. On first launch the app reads Play's install referrer once to look for that code. What it reads stays on your phone and isn't sent to us.</li>
+</ul>
+
 <h3>Ads</h3>
 <p>There are no ads in the app right now. If we ever decide to show ads, we'll update this page and the store listing first.</p>
 
 <h3>Notifications</h3>
-<p>Prayer, Ramadan and special-day notifications are scheduled on your phone; no information is sent anywhere for this.</p>
+<p>Prayer, Ramadan and special-day notifications are scheduled on your phone; no information is sent anywhere for this. To tell you that a shared khatm is completed, the app asks our server for its status from time to time; only the khatm code is sent.</p>
 
 <h3>Children</h3>
 <p>Ayet is suitable for all ages and doesn't ask anyone for their age or identity.</p>
 
 <h3>Deleting your data</h3>
-<p>Deleting the app deletes all Ayet data on your phone. The file you saved with "Back up" and the images you shared stay on your phone; you can delete them separately if you like. If Android backup is turned on, your information may come back from your Google backup when you reinstall the app. We don't keep any account or record in your name. If you have a request about your Guide questions, write to us.</p>
+<p>Deleting the app deletes all Ayet data on your phone. The file you saved with "Back up" and the images you shared stay on your phone; you can delete them separately if you like. If Android backup is turned on, your information may come back from your Google backup when you reinstall the app. We don't keep accounts. Deleting the app doesn't delete shared khatm information on the server: release your juz or delete the khatm you opened first; otherwise it is deleted automatically within the period above. If you want a shared khatm deleted, email us its code. If you have a request about your Guide questions, write to us.</p>
 
 <h3>Changes and contact</h3>
 <p>If this page changes, we'll update the date. Questions: <a href="mailto:brktobrk@hotmail.com" dir="ltr">brktobrk@hotmail.com</a></p>
-<p>Last updated: December 10, 2026</p>
+<p>Last updated: December 24, 2026</p>
 <p class="top"><a href="#">↑</a></p>
 </section>
 
@@ -168,12 +190,12 @@
 <h2>Confidentialité</h2>
 
 <h3>En bref</h3>
-<p>Pas besoin de compte pour utiliser Ayet, et nous ne vous demandons ni votre nom ni votre e-mail. Votre lecture, votre khatm, votre série et vos notes restent uniquement sur votre téléphone ; nous ne pouvons pas les voir. Une information ne quitte votre téléphone que lorsqu'il le faut pour faire quelque chose, et nous avons noté chaque cas ci-dessous. Nous ne collectons, ne gardons et ne partageons avec personne aucune information sur votre pratique religieuse.</p>
+<p>Pas besoin de compte pour utiliser Ayet, et nous ne vous demandons ni votre nom ni votre e-mail. Votre lecture, votre khatm personnel, votre série et vos notes restent uniquement sur votre téléphone ; nous ne pouvons pas les voir. Une information ne quitte votre téléphone que lorsqu'il le faut pour faire quelque chose, et nous avons noté chaque cas ci-dessous. Une information sur votre pratique religieuse n'arrive sur notre serveur que dans un seul cas : si vous ouvrez ou rejoignez un khatm partagé, les données de ce khatm (ci-dessous). En dehors de cela, nous ne collectons, ne gardons et ne partageons avec personne aucune information sur votre pratique religieuse.</p>
 
 <h3>Ce qui reste sur votre téléphone</h3>
 <p>Tout ceci est gardé uniquement sur votre téléphone, sans être envoyé à nous ni à un autre serveur :</p>
 <ul>
-  <li>L'avancement de votre khatm, la page où vous en êtes et vos khatms passés</li>
+  <li>L'avancement de votre khatm, la page où vous en êtes et vos khatms passés (khatm partagé : voir plus bas)</li>
   <li>Votre avancement dans le Verset du jour, les versets lus, votre série et vos statistiques</li>
   <li>Ma liste, vos favoris, vos notes et vos marque-pages</li>
   <li>Vos réglages (thème, taille du texte, traduction, récitateur, notifications)</li>
@@ -192,21 +214,32 @@
   <li><strong>Rapports de plantage :</strong> Si l'application plante, Android peut créer un rapport technique, sans votre nom, et l'envoyer à Google Play (selon les réglages de votre téléphone). Nous ne voyons ces rapports que regroupés, et seulement pour corriger les erreurs.</li>
 </ul>
 
+<h3>Khatm partagé</h3>
+<p>Un khatm partagé est un khatm dont les 30 juz sont répartis entre les personnes qui ont son lien. Ce qui suit ne s'applique que si vous ouvrez ou rejoignez un khatm partagé, ou si vous ouvrez son lien.</p>
+<ul>
+  <li><strong>Ce qui est gardé sur le serveur :</strong> Le nom du khatm, votre pseudo, les juz que vous avez pris et s'ils sont lus, la langue et les dates du khatm. Toute personne ayant le lien voit le nom du khatm et les pseudos. Un khatm ouvert en mémoire d'un proche peut porter son nom. Vous n'êtes pas obligé d'utiliser votre vrai nom.</li>
+  <li><strong>Limites et abus :</strong> Pour les limites quotidiennes, nous gardons une empreinte SHA-256 salée de votre adresse internet (IP) et, à l'ouverture d'un khatm, de l'identifiant d'installation de l'application. L'adresse et l'identifiant eux-mêmes ne sont pas enregistrés, et ces empreintes sont effacées le lendemain. Si vous signalez un khatm comme inapproprié, l'empreinte de votre adresse IP reste jusqu'à la suppression de ce khatm.</li>
+  <li><strong>Clés :</strong> Des clés aléatoires prouvant qu'un juz ou un khatm est à vous sont gardées sur votre téléphone (sur le web, dans votre navigateur) ; le serveur n'en garde que les empreintes. Si vous participez depuis la page web, votre navigateur garde seulement votre clé de participant, le dernier pseudo saisi et votre acceptation des conditions d'utilisation.</li>
+  <li><strong>Conservation et suppression :</strong> Un khatm se ferme 40 jours après son ouverture, ou 7 jours après avoir été terminé (47 jours au plus), puis il est effacé lors du nettoyage quotidien. Il peut rester jusqu'à 7 jours de plus dans la sauvegarde automatique de notre hébergeur. La personne qui l'a ouvert peut le supprimer à tout moment ; un participant peut libérer son juz tant que le khatm n'est pas terminé.</li>
+  <li><strong>Sous-traitant :</strong> Notre serveur fonctionne chez Cloudflare ; la base de données est en Europe de l'Ouest. Cloudflare traite ces données pour notre compte.</li>
+  <li><strong>Installation depuis la page web :</strong> Le bouton « Installer l’application » de la page du khatm partagé transmet le code du khatm à Google Play. Au premier lancement, l'application lit une fois la source d'installation fournie par Play pour y chercher ce code. Ce qui est lu reste sur votre téléphone et ne nous est pas envoyé.</li>
+</ul>
+
 <h3>Publicité</h3>
 <p>Il n'y a pas de publicité dans l'application pour le moment. Si nous décidons d'en afficher, nous mettrons d'abord à jour cette page et la fiche sur la boutique.</p>
 
 <h3>Notifications</h3>
-<p>Les notifications de prière, du Ramadan et des jours particuliers sont programmées sur votre téléphone ; aucune information n'est envoyée pour cela.</p>
+<p>Les notifications de prière, du Ramadan et des jours particuliers sont programmées sur votre téléphone ; aucune information n'est envoyée pour cela. Pour vous annoncer qu'un khatm partagé est terminé, l'application demande de temps en temps son état à notre serveur ; seul le code du khatm est envoyé.</p>
 
 <h3>Enfants</h3>
 <p>Ayet convient à tous les âges et ne demande à personne son âge ni son identité.</p>
 
 <h3>Suppression</h3>
-<p>Désinstaller l'application supprime toutes les données Ayet de votre téléphone. Le fichier enregistré avec « Sauvegarder » et les images que vous avez partagées restent sur votre téléphone ; vous pouvez les supprimer à part si vous le souhaitez. Si la sauvegarde Android est activée, vos informations peuvent revenir de votre sauvegarde Google quand vous réinstallez l'application. Nous ne gardons aucun compte ni aucun dossier à votre nom. Pour toute demande au sujet de vos questions au Guide, écrivez-nous.</p>
+<p>Désinstaller l'application supprime toutes les données Ayet de votre téléphone. Le fichier enregistré avec « Sauvegarder » et les images que vous avez partagées restent sur votre téléphone ; vous pouvez les supprimer à part si vous le souhaitez. Si la sauvegarde Android est activée, vos informations peuvent revenir de votre sauvegarde Google quand vous réinstallez l'application. Nous ne tenons aucun compte. Désinstaller l'application n'efface pas les données des khatms partagés sur le serveur : libérez d'abord votre juz ou supprimez le khatm que vous avez ouvert ; sinon elles sont effacées automatiquement dans le délai indiqué plus haut. Pour faire supprimer un khatm partagé, envoyez-nous son code par e-mail. Pour toute demande au sujet de vos questions au Guide, écrivez-nous.</p>
 
 <h3>Modifications et contact</h3>
 <p>Si cette page change, nous indiquerons la date de mise à jour. Pour vos questions : <a href="mailto:brktobrk@hotmail.com" dir="ltr">brktobrk@hotmail.com</a></p>
-<p>Dernière mise à jour : 10 décembre 2026</p>
+<p>Dernière mise à jour : 24 décembre 2026</p>
 <p class="top"><a href="#">↑</a></p>
 </section>
 
@@ -214,12 +247,12 @@
 <h2>Privasi</h2>
 
 <h3>Singkatnya</h3>
-<p>Anda tidak perlu membuat akun untuk memakai Ayet, dan kami tidak meminta nama atau email Anda. Bacaan, khatam, rentetan, dan catatan Anda hanya ada di ponsel Anda; kami tidak bisa melihatnya. Informasi keluar dari ponsel Anda hanya kalau memang diperlukan untuk menjalankan sesuatu, dan semuanya kami tulis satu per satu di bawah. Kami tidak mengumpulkan, menyimpan, atau membagikan informasi apa pun tentang ibadah Anda kepada siapa pun.</p>
+<p>Anda tidak perlu membuat akun untuk memakai Ayet, dan kami tidak meminta nama atau email Anda. Bacaan, khatam pribadi, rentetan, dan catatan Anda hanya ada di ponsel Anda; kami tidak bisa melihatnya. Informasi keluar dari ponsel Anda hanya kalau memang diperlukan untuk menjalankan sesuatu, dan semuanya kami tulis satu per satu di bawah. Informasi tentang ibadah Anda sampai ke server kami hanya dalam satu hal: kalau Anda membuka atau mengikuti khatam bersama, data khatam itu (di bawah). Selain itu, kami tidak mengumpulkan, menyimpan, atau membagikan informasi apa pun tentang ibadah Anda kepada siapa pun.</p>
 
 <h3>Yang tetap di ponsel Anda</h3>
 <p>Semua ini hanya disimpan di ponsel Anda, tidak dikirim ke kami atau ke server lain:</p>
 <ul>
-  <li>Kemajuan khatam, halaman terakhir Anda, dan khatam sebelumnya</li>
+  <li>Kemajuan khatam, halaman terakhir Anda, dan khatam sebelumnya (khatam bersama ada di bawah)</li>
   <li>Kemajuan Ayat Hari Ini, ayat yang sudah dibaca, rentetan, dan statistik Anda</li>
   <li>Daftarku, favorit, catatan, dan penanda Anda</li>
   <li>Pengaturan Anda (tema, ukuran huruf, terjemahan, qari, pilihan notifikasi)</li>
@@ -238,21 +271,32 @@
   <li><strong>Laporan crash:</strong> Kalau aplikasi tiba-tiba berhenti, Android bisa membuat laporan teknis tanpa nama Anda dan mengirimnya ke Google Play (tergantung pengaturan ponsel Anda). Kami hanya melihat laporan ini secara gabungan, dan hanya untuk memperbaiki kesalahan.</li>
 </ul>
 
+<h3>Khatam bersama</h3>
+<p>Khatam bersama adalah khatam yang 30 juznya dibagi di antara orang yang punya tautannya. Hal berikut hanya berlaku kalau Anda membuka atau mengikuti khatam bersama, atau membuka tautannya.</p>
+<ul>
+  <li><strong>Yang disimpan di server:</strong> Nama khatam, nama panggilan Anda, juz yang Anda ambil dan status bacanya, serta bahasa dan tanggal khatam. Siapa pun yang punya tautan bisa melihat nama khatam dan nama panggilan. Khatam yang dibuka untuk mengenang seseorang bisa memuat namanya. Anda tidak harus memakai nama asli.</li>
+  <li><strong>Batas dan penyalahgunaan:</strong> Untuk batas harian, kami menyimpan hash SHA-256 bergaram dari alamat internet (IP) Anda dan, saat membuka khatam, dari ID pemasangan aplikasi. Alamat dan ID aslinya tidak disimpan, dan hash ini dihapus keesokan harinya. Kalau Anda melaporkan khatam sebagai tidak pantas, hash alamat IP Anda disimpan sampai khatam itu dihapus.</li>
+  <li><strong>Kunci:</strong> Kunci acak yang menandai bahwa suatu juz atau khatam milik Anda disimpan di ponsel Anda (di web, di peramban Anda); server hanya menyimpan hashnya. Kalau Anda ikut lewat halaman web, peramban Anda hanya menyimpan kunci peserta, nama panggilan terakhir yang Anda ketik, dan persetujuan Anda atas ketentuan penggunaan.</li>
+  <li><strong>Masa simpan dan penghapusan:</strong> Khatam ditutup 40 hari setelah dibuka, atau 7 hari setelah selesai (paling lama 47 hari), lalu dihapus saat pembersihan harian. Data itu bisa tetap ada paling lama 7 hari lagi di cadangan otomatis penyedia server kami. Pembuka khatam bisa menghapusnya kapan saja; peserta bisa melepas juznya selama khatam belum selesai.</li>
+  <li><strong>Pemroses:</strong> Server kami berjalan di Cloudflare; basis datanya ada di Eropa Barat. Cloudflare memproses data ini atas nama kami.</li>
+  <li><strong>Pemasangan dari halaman web:</strong> Tombol "Pasang aplikasi" di halaman khatam bersama meneruskan kode khatam ke Google Play. Saat pertama dibuka, aplikasi membaca sumber pemasangan dari Play satu kali untuk mencari kode itu. Yang dibaca tetap di ponsel Anda dan tidak dikirim ke kami.</li>
+</ul>
+
 <h3>Iklan</h3>
 <p>Saat ini tidak ada iklan di aplikasi. Kalau kami memutuskan menampilkan iklan, halaman ini dan informasi di toko aplikasi akan kami perbarui lebih dulu.</p>
 
 <h3>Notifikasi</h3>
-<p>Notifikasi salat, Ramadan, dan hari istimewa dijadwalkan di ponsel Anda; tidak ada informasi yang dikirim ke mana pun untuk ini.</p>
+<p>Notifikasi salat, Ramadan, dan hari istimewa dijadwalkan di ponsel Anda; tidak ada informasi yang dikirim ke mana pun untuk ini. Untuk memberi tahu bahwa khatam bersama sudah selesai, aplikasi sesekali menanyakan statusnya ke server kami; yang dikirim hanya kode khatam.</p>
 
 <h3>Anak-anak</h3>
 <p>Ayet cocok untuk segala usia dan tidak meminta usia atau identitas siapa pun.</p>
 
 <h3>Menghapus data</h3>
-<p>Menghapus aplikasi akan menghapus semua data Ayet di ponsel Anda. File yang Anda simpan lewat "Cadangkan" dan gambar yang Anda bagikan tetap ada di ponsel Anda; kalau mau, Anda bisa menghapusnya secara terpisah. Kalau pencadangan Android aktif, informasi Anda bisa kembali dari cadangan Google saat Anda memasang ulang aplikasi. Kami tidak menyimpan akun atau catatan atas nama Anda. Kalau ada permintaan soal pertanyaan Anda ke Pemandu, tulis ke kami.</p>
+<p>Menghapus aplikasi akan menghapus semua data Ayet di ponsel Anda. File yang Anda simpan lewat "Cadangkan" dan gambar yang Anda bagikan tetap ada di ponsel Anda; kalau mau, Anda bisa menghapusnya secara terpisah. Kalau pencadangan Android aktif, informasi Anda bisa kembali dari cadangan Google saat Anda memasang ulang aplikasi. Kami tidak menyimpan akun. Menghapus aplikasi tidak menghapus data khatam bersama di server: lepaskan dulu juz Anda atau hapus khatam yang Anda buka; kalau tidak, data itu terhapus sendiri dalam masa simpan di atas. Kalau ingin sebuah khatam bersama dihapus, kirim kodenya kepada kami lewat email. Kalau ada permintaan soal pertanyaan Anda ke Pemandu, tulis ke kami.</p>
 
 <h3>Perubahan dan kontak</h3>
 <p>Kalau halaman ini berubah, tanggal pembaruannya kami tulis. Untuk pertanyaan: <a href="mailto:brktobrk@hotmail.com" dir="ltr">brktobrk@hotmail.com</a></p>
-<p>Terakhir diperbarui: 10 Desember 2026</p>
+<p>Terakhir diperbarui: 24 Desember 2026</p>
 <p class="top"><a href="#">↑</a></p>
 </section>
 
@@ -260,12 +304,12 @@
 <h2>গোপনীয়তা</h2>
 
 <h3>সংক্ষেপে</h3>
-<p>Ayet ব্যবহার করতে কোনো অ্যাকাউন্ট খুলতে হয় না, আমরা আপনার নাম বা ইমেইলও চাই না। আপনার পড়া, খতম, ধারা আর নোট শুধু আপনার ফোনেই থাকে; আমরা এগুলো দেখতে পাই না। কোনো কাজ করতে যতটুকু তথ্য লাগে, শুধু ততটুকুই আপনার ফোন থেকে বাইরে যায়, আর সবগুলো আমরা নিচে একটা একটা করে লিখেছি। আপনার ইবাদত সম্পর্কে কোনো তথ্য আমরা সংগ্রহ করি না, জমা রাখি না, কাউকে দিই না।</p>
+<p>Ayet ব্যবহার করতে কোনো অ্যাকাউন্ট খুলতে হয় না, আমরা আপনার নাম বা ইমেইলও চাই না। আপনার পড়া, নিজের খতম, ধারা আর নোট শুধু আপনার ফোনেই থাকে; আমরা এগুলো দেখতে পাই না। কোনো কাজ করতে যতটুকু তথ্য লাগে, শুধু ততটুকুই আপনার ফোন থেকে বাইরে যায়, আর সবগুলো আমরা নিচে একটা একটা করে লিখেছি। আপনার ইবাদত সম্পর্কে তথ্য আমাদের সার্ভারে আসে শুধু একটি ক্ষেত্রে: আপনি যৌথ খতম খুললে বা তাতে যোগ দিলে, সেই খতমের তথ্য (নিচে)। এর বাইরে আপনার ইবাদত সম্পর্কে কোনো তথ্য আমরা সংগ্রহ করি না, জমা রাখি না, কাউকে দিই না।</p>
 
 <h3>যা আপনার ফোনেই থাকে</h3>
 <p>এগুলো শুধু আপনার ফোনে রাখা হয়, আমাদের বা অন্য কোনো সার্ভারে পাঠানো হয় না:</p>
 <ul>
-  <li>খতমে আপনার অগ্রগতি, যে পৃষ্ঠায় থেমেছেন, আগের খতমগুলো</li>
+  <li>খতমে আপনার অগ্রগতি, যে পৃষ্ঠায় থেমেছেন, আগের খতমগুলো (যৌথ খতম নিচে)</li>
   <li>আজকের আয়াতে আপনার অগ্রগতি, পড়া আয়াত, আপনার ধারা ও পরিসংখ্যান</li>
   <li>আমার তালিকা, প্রিয় আয়াত, নোট ও বুকমার্ক</li>
   <li>আপনার সেটিংস (থিম, লেখার আকার, অনুবাদ, ক্বারি, নোটিফিকেশনের পছন্দ)</li>
@@ -284,21 +328,32 @@
   <li><strong>ক্র্যাশ রিপোর্ট:</strong> অ্যাপ হঠাৎ বন্ধ হয়ে গেলে Android আপনার নাম ছাড়া একটি কারিগরি রিপোর্ট বানিয়ে Google Play-তে পাঠাতে পারে (আপনার ফোনের সেটিংস অনুযায়ী)। আমরা এই রিপোর্ট শুধু সম্মিলিতভাবে দেখি, আর শুধু ত্রুটি ঠিক করার জন্য।</li>
 </ul>
 
+<h3>যৌথ খতম</h3>
+<p>যৌথ খতম হলো এমন খতম, যার ৩০ পারা লিংক যাদের কাছে আছে তারা ভাগ করে পড়ে। আপনি যৌথ খতম খুললে, যোগ দিলে বা তার লিংক খুললে তবেই নিচের কথাগুলো প্রযোজ্য।</p>
+<ul>
+  <li><strong>সার্ভারে যা থাকে:</strong> খতমের নাম, আপনার ডাকনাম, আপনার নেওয়া পারা ও পড়া হয়েছে কি না, খতমের ভাষা ও তারিখ। লিংক যার কাছে আছে সে-ই খতমের নাম আর ডাকনামগুলো দেখতে পায়। কারও স্মরণে খোলা খতমের নামে তাঁর নাম থাকতে পারে। আসল নাম লেখা বাধ্যতামূলক নয়।</li>
+  <li><strong>সীমা ও অপব্যবহার:</strong> দৈনিক সীমার জন্য আপনার ইন্টারনেট ঠিকানার (IP) এবং খতম খোলার সময় অ্যাপের ইনস্টলেশন আইডির সল্টযুক্ত SHA-256 হ্যাশ রাখা হয়। মূল ঠিকানা ও আইডি জমা রাখা হয় না, আর এই হ্যাশ পরদিন মুছে যায়। কোনো খতমকে আপত্তিকর বলে রিপোর্ট করলে আপনার IP ঠিকানার হ্যাশ সেই খতম মুছে যাওয়া পর্যন্ত থাকে।</li>
+  <li><strong>কী (key):</strong> কোনো পারা বা খতম যে আপনার, তা বোঝানোর এলোমেলো কী আপনার ফোনে (ওয়েবে আপনার ব্রাউজারে) থাকে; সার্ভারে থাকে শুধু সেগুলোর হ্যাশ। ওয়েব পেজ থেকে যোগ দিলে আপনার ব্রাউজারে শুধু অংশগ্রহণকারীর কী, শেষ লেখা ডাকনাম আর ব্যবহারের শর্তে আপনার সম্মতি থাকে।</li>
+  <li><strong>কত দিন থাকে ও মুছে ফেলা:</strong> খতম খোলার ৪০ দিন পর, অথবা সম্পন্ন হলে তার ৭ দিন পর বন্ধ হয় (সর্বোচ্চ ৪৭ দিন) এবং দৈনিক পরিষ্কারে মুছে যায়। আমাদের সার্ভার সেবাদাতার স্বয়ংক্রিয় ব্যাকআপে তা আরও সর্বোচ্চ ৭ দিন থাকতে পারে। যিনি খুলেছেন তিনি যেকোনো সময় মুছতে পারেন; খতম শেষ না হলে অংশগ্রহণকারী নিজের পারা ছেড়ে দিতে পারেন।</li>
+  <li><strong>প্রক্রিয়াকারী:</strong> আমাদের সার্ভার Cloudflare-এ চলে; ডেটাবেস পশ্চিম ইউরোপে। Cloudflare আমাদের হয়ে এই তথ্য প্রক্রিয়া করে।</li>
+  <li><strong>ওয়েব পেজ থেকে ইনস্টল:</strong> যৌথ খতম পেজের "অ্যাপ ইনস্টল করুন" বোতাম খতমের কোডটি Google Play-কে দেয়। প্রথমবার খোলার সময় অ্যাপ ওই কোড খুঁজতে Play-এর ইনস্টল-উৎসের তথ্য একবার পড়ে। যা পড়া হয় তা আপনার ফোনেই থাকে, আমাদের পাঠানো হয় না।</li>
+</ul>
+
 <h3>বিজ্ঞাপন</h3>
 <p>এখন অ্যাপে কোনো বিজ্ঞাপন নেই। কখনো বিজ্ঞাপন দেখানোর সিদ্ধান্ত নিলে আগে এই পাতা আর স্টোরের তথ্য হালনাগাদ করব।</p>
 
 <h3>নোটিফিকেশন</h3>
-<p>নামাজ, রমজান ও বিশেষ দিনের নোটিফিকেশন আপনার ফোনেই সময় ঠিক করে রাখা হয়; এর জন্য কোথাও কোনো তথ্য পাঠানো হয় না।</p>
+<p>নামাজ, রমজান ও বিশেষ দিনের নোটিফিকেশন আপনার ফোনেই সময় ঠিক করে রাখা হয়; এর জন্য কোথাও কোনো তথ্য পাঠানো হয় না। যৌথ খতম সম্পন্ন হলে জানানোর জন্য অ্যাপ মাঝে মাঝে আমাদের সার্ভার থেকে খতমের অবস্থা জেনে নেয়; এতে শুধু খতমের কোড যায়।</p>
 
 <h3>শিশু</h3>
 <p>Ayet সব বয়সের জন্য উপযোগী, আর কারও কাছে বয়স বা পরিচয় চায় না।</p>
 
 <h3>মুছে ফেলা</h3>
-<p>অ্যাপ মুছে ফেললে আপনার ফোনের Ayet-এর সব ডেটা মুছে যায়। "ব্যাকআপ নিন" দিয়ে রাখা ফাইল আর আপনার শেয়ার করা ছবি আপনার ফোনে থেকে যায়; চাইলে সেগুলো আলাদা করে মুছতে পারেন। আপনার ফোনে Android ব্যাকআপ চালু থাকলে অ্যাপ আবার ইনস্টল করলে আপনার তথ্য Google ব্যাকআপ থেকে ফিরে আসতে পারে। আমাদের কাছে আপনার নামে কোনো অ্যাকাউন্ট বা রেকর্ড নেই। গাইডকে করা প্রশ্ন নিয়ে কোনো অনুরোধ থাকলে আমাদের লিখুন।</p>
+<p>অ্যাপ মুছে ফেললে আপনার ফোনের Ayet-এর সব ডেটা মুছে যায়। "ব্যাকআপ নিন" দিয়ে রাখা ফাইল আর আপনার শেয়ার করা ছবি আপনার ফোনে থেকে যায়; চাইলে সেগুলো আলাদা করে মুছতে পারেন। আপনার ফোনে Android ব্যাকআপ চালু থাকলে অ্যাপ আবার ইনস্টল করলে আপনার তথ্য Google ব্যাকআপ থেকে ফিরে আসতে পারে। আমরা কোনো অ্যাকাউন্ট রাখি না। অ্যাপ মুছে ফেললে সার্ভারে থাকা যৌথ খতমের তথ্য মোছে না: আগে আপনার পারা ছেড়ে দিন বা আপনার খোলা খতম মুছুন; না করলে উপরের সময়সীমার মধ্যে তা নিজে থেকেই মুছে যায়। কোনো যৌথ খতম মুছে ফেলতে চাইলে তার কোড আমাদের ইমেইল করুন। গাইডকে করা প্রশ্ন নিয়ে কোনো অনুরোধ থাকলে আমাদের লিখুন।</p>
 
 <h3>পরিবর্তন ও যোগাযোগ</h3>
 <p>এই পাতা বদলালে আমরা হালনাগাদের তারিখ লিখে দেব। প্রশ্ন থাকলে: <a href="mailto:brktobrk@hotmail.com" dir="ltr">brktobrk@hotmail.com</a></p>
-<p>সর্বশেষ হালনাগাদ: 10 ডিসেম্বর, 2026</p>
+<p>সর্বশেষ হালনাগাদ: 24 ডিসেম্বর, 2026</p>
 <p class="top"><a href="#">↑</a></p>
 </section>
 
@@ -306,12 +361,12 @@
 <h2>رازداری</h2>
 
 <h3>مختصر بات</h3>
-<p>Ayet استعمال کرنے کے لیے آپ کو اکاؤنٹ نہیں بنانا پڑتا، اور ہم آپ کا نام یا ای میل نہیں مانگتے۔ آپ کی تلاوت، ختم، سلسلہ اور نوٹس صرف آپ کے فون میں رہتے ہیں؛ ہم انہیں نہیں دیکھ سکتے۔ آپ کے فون سے کوئی معلومات صرف تب باہر جاتی ہے جب کسی کام کے لیے ضروری ہو، اور ہم نے نیچے ایک ایک کر کے سب لکھ دیا ہے۔ ہم آپ کی عبادت کے بارے میں کوئی معلومات نہ جمع کرتے ہیں، نہ رکھتے ہیں، نہ کسی کو دیتے ہیں۔</p>
+<p>Ayet استعمال کرنے کے لیے آپ کو اکاؤنٹ نہیں بنانا پڑتا، اور ہم آپ کا نام یا ای میل نہیں مانگتے۔ آپ کی تلاوت، اپنا ختم، سلسلہ اور نوٹس صرف آپ کے فون میں رہتے ہیں؛ ہم انہیں نہیں دیکھ سکتے۔ آپ کے فون سے کوئی معلومات صرف تب باہر جاتی ہے جب کسی کام کے لیے ضروری ہو، اور ہم نے نیچے ایک ایک کر کے سب لکھ دیا ہے۔ آپ کی عبادت سے متعلق معلومات صرف ایک صورت میں ہمارے سرور تک آتی ہے: اگر آپ اجتماعی ختم شروع کریں یا اس میں شامل ہوں تو اس ختم کی تفصیل (نیچے)۔ اس کے علاوہ ہم آپ کی عبادت کے بارے میں کوئی معلومات نہ جمع کرتے ہیں، نہ رکھتے ہیں، نہ کسی کو دیتے ہیں۔</p>
 
 <h3>جو آپ کے فون میں رہتا ہے</h3>
 <p>یہ سب صرف آپ کے فون میں محفوظ ہوتا ہے، ہمیں یا کسی اور سرور کو نہیں بھیجا جاتا:</p>
 <ul>
-  <li>ختم میں آپ کی پیش رفت، جس صفحے پر آپ رکے، اور پچھلے ختم</li>
+  <li>ختم میں آپ کی پیش رفت، جس صفحے پر آپ رکے، اور پچھلے ختم (اجتماعی ختم نیچے ہے)</li>
   <li>آج کی آیت میں آپ کی پیش رفت، پڑھی ہوئی آیات، آپ کا سلسلہ اور اعداد و شمار</li>
   <li>میری فہرست، پسندیدہ آیات، نوٹس اور بک مارکس</li>
   <li>آپ کی ترتیبات (تھیم، حروف کا سائز، ترجمہ، قاری، اطلاعات کی پسند)</li>
@@ -330,21 +385,32 @@
   <li><strong>کریش رپورٹس:</strong> اگر ایپ اچانک بند ہو جائے تو Android آپ کے نام کے بغیر ایک تکنیکی رپورٹ بنا کر Google Play کو بھیج سکتا ہے (یہ آپ کے فون کی ترتیب پر ہے)۔ ہم یہ رپورٹس صرف مجموعی شکل میں اور صرف خرابیاں ٹھیک کرنے کے لیے دیکھتے ہیں۔</li>
 </ul>
 
+<h3>اجتماعی ختم</h3>
+<p>اجتماعی ختم وہ ختم ہے جس کے 30 پارے لنک رکھنے والے لوگ آپس میں بانٹتے ہیں۔ آگے لکھی باتیں صرف تب لاگو ہوتی ہیں جب آپ اجتماعی ختم شروع کریں، اس میں شامل ہوں یا اس کا لنک کھولیں۔</p>
+<ul>
+  <li><strong>سرور پر کیا رہتا ہے:</strong> ختم کا نام، آپ کا عرفی نام، آپ کے لیے ہوئے پارے اور پڑھے جانے کی حالت، ختم کی زبان اور تاریخیں۔ ختم کا نام اور عرفی نام ہر وہ شخص دیکھ سکتا ہے جس کے پاس لنک ہو۔ کسی کی یاد میں شروع کیے گئے ختم کے نام میں ان کا نام ہو سکتا ہے۔ اصلی نام لکھنا ضروری نہیں۔</li>
+  <li><strong>حدیں اور غلط استعمال:</strong> روزانہ کی حدوں کے لیے آپ کے انٹرنیٹ پتے (IP) کا، اور ختم شروع کرتے وقت ایپ کی انسٹالیشن آئی ڈی کا، سالٹ والا SHA-256 ہیش رکھا جاتا ہے۔ اصل پتہ اور آئی ڈی محفوظ نہیں کیے جاتے، اور یہ ہیش اگلے دن مٹا دیے جاتے ہیں۔ اگر آپ کسی ختم کو نامناسب بتا کر رپورٹ کریں تو آپ کے IP پتے کا ہیش اس ختم کے حذف ہونے تک رہتا ہے۔</li>
+  <li><strong>کلیدیں:</strong> کوئی پارہ یا ختم آپ کا ہے، یہ ظاہر کرنے والی بے ترتیب کلیدیں آپ کے فون میں (ویب پر آپ کے براؤزر میں) رہتی ہیں؛ سرور پر صرف ان کے ہیش ہوتے ہیں۔ ویب صفحے سے شامل ہوں تو آپ کے براؤزر میں صرف شریک کی کلید، آخری لکھا ہوا عرفی نام اور استعمال کی شرائط کی منظوری رہتی ہے۔</li>
+  <li><strong>مدت اور حذف:</strong> ختم شروع ہونے کے 40 دن بعد، یا مکمل ہونے کے 7 دن بعد بند ہو جاتا ہے (زیادہ سے زیادہ 47 دن) اور روزانہ کی صفائی میں مٹا دیا جاتا ہے۔ ہمارے سرور فراہم کنندہ کے خودکار بیک اپ میں وہ مزید زیادہ سے زیادہ 7 دن رہ سکتا ہے۔ شروع کرنے والا کسی بھی وقت اسے حذف کر سکتا ہے؛ ختم مکمل نہ ہوا ہو تو شریک اپنا پارہ چھوڑ سکتا ہے۔</li>
+  <li><strong>پروسیسر:</strong> ہمارا سرور Cloudflare پر چلتا ہے؛ ڈیٹابیس مغربی یورپ میں ہے۔ Cloudflare یہ معلومات ہماری طرف سے پروسیس کرتا ہے۔</li>
+  <li><strong>ویب صفحے سے انسٹال:</strong> اجتماعی ختم کے صفحے کا "ایپ انسٹال کریں" بٹن ختم کا کوڈ Google Play کو دیتا ہے۔ پہلی بار کھلنے پر ایپ وہ کوڈ ڈھونڈنے کے لیے Play کی انسٹال کے ماخذ کی معلومات ایک بار پڑھتی ہے۔ جو پڑھا جاتا ہے وہ آپ کے فون میں رہتا ہے، ہمیں نہیں بھیجا جاتا۔</li>
+</ul>
+
 <h3>اشتہارات</h3>
 <p>فی الحال ایپ میں کوئی اشتہار نہیں۔ اگر ہم اشتہار دکھانے کا فیصلہ کریں تو پہلے یہ صفحہ اور اسٹور کی معلومات اپ ڈیٹ کریں گے۔</p>
 
 <h3>اطلاعات</h3>
-<p>نماز، رمضان اور خاص دنوں کی اطلاعات آپ کے فون ہی میں طے کی جاتی ہیں؛ اس کے لیے کہیں کوئی معلومات نہیں بھیجی جاتیں۔</p>
+<p>نماز، رمضان اور خاص دنوں کی اطلاعات آپ کے فون ہی میں طے کی جاتی ہیں؛ اس کے لیے کہیں کوئی معلومات نہیں بھیجی جاتیں۔ اجتماعی ختم مکمل ہونے کی خبر دینے کے لیے ایپ وقتاً فوقتاً ہمارے سرور سے ختم کی حالت پوچھتی ہے؛ اس میں صرف ختم کا کوڈ جاتا ہے۔</p>
 
 <h3>بچے</h3>
 <p>Ayet ہر عمر کے لیے مناسب ہے اور کسی سے عمر یا شناخت نہیں پوچھتی۔</p>
 
 <h3>حذف کرنا</h3>
-<p>ایپ حذف کرنے سے آپ کے فون سے Ayet کا سارا ڈیٹا مٹ جاتا ہے۔ "بیک اپ لیں" سے محفوظ کی ہوئی فائل اور آپ کی شیئر کی ہوئی تصویریں آپ کے فون میں رہتی ہیں؛ چاہیں تو انہیں الگ سے حذف کر سکتے ہیں۔ اگر آپ کے فون میں Android بیک اپ آن ہے تو ایپ دوبارہ انسٹال کرنے پر آپ کی معلومات Google بیک اپ سے واپس آ سکتی ہیں۔ ہمارے پاس آپ کے نام کا کوئی اکاؤنٹ یا ریکارڈ نہیں۔ رہنما سے پوچھے گئے سوالات کے بارے میں کوئی درخواست ہو تو ہمیں لکھیں۔</p>
+<p>ایپ حذف کرنے سے آپ کے فون سے Ayet کا سارا ڈیٹا مٹ جاتا ہے۔ "بیک اپ لیں" سے محفوظ کی ہوئی فائل اور آپ کی شیئر کی ہوئی تصویریں آپ کے فون میں رہتی ہیں؛ چاہیں تو انہیں الگ سے حذف کر سکتے ہیں۔ اگر آپ کے فون میں Android بیک اپ آن ہے تو ایپ دوبارہ انسٹال کرنے پر آپ کی معلومات Google بیک اپ سے واپس آ سکتی ہیں۔ ہم کوئی اکاؤنٹ نہیں رکھتے۔ ایپ حذف کرنے سے سرور پر موجود اجتماعی ختم کی معلومات حذف نہیں ہوتیں: پہلے اپنا پارہ چھوڑ دیں یا اپنا شروع کیا ہوا ختم حذف کریں؛ ورنہ وہ اوپر بتائی گئی مدت میں خود مٹ جاتی ہیں۔ کسی اجتماعی ختم کو حذف کروانا ہو تو اس کا کوڈ ہمیں ای میل کریں۔ رہنما سے پوچھے گئے سوالات کے بارے میں کوئی درخواست ہو تو ہمیں لکھیں۔</p>
 
 <h3>تبدیلیاں اور رابطہ</h3>
 <p>اگر یہ صفحہ بدلے تو ہم اپ ڈیٹ کی تاریخ لکھیں گے۔ سوالات کے لیے: <a href="mailto:brktobrk@hotmail.com" dir="ltr">brktobrk@hotmail.com</a></p>
-<p>آخری اپ ڈیٹ: 10 دسمبر، 2026</p>
+<p>آخری اپ ڈیٹ: 24 دسمبر، 2026</p>
 <p class="top"><a href="#">↑</a></p>
 </section>
 
@@ -352,12 +418,12 @@
 <h2>الخصوصية</h2>
 
 <h3>باختصار</h3>
-<p>لا تحتاج إلى حساب لاستخدام Ayet، ولا نطلب اسمك ولا بريدك الإلكتروني. قراءتك وختمتك وسلسلتك وملاحظاتك تبقى على هاتفك فقط؛ ولا يمكننا رؤيتها. لا تخرج أي معلومة من هاتفك إلا إذا احتاج إليها أمر تريد القيام به، وقد ذكرنا كل الحالات أدناه واحدة واحدة. لا نجمع أي معلومة عن عبادتك ولا نحتفظ بها ولا نشاركها مع أحد.</p>
+<p>لا تحتاج إلى حساب لاستخدام Ayet، ولا نطلب اسمك ولا بريدك الإلكتروني. قراءتك وختمتك الشخصية وسلسلتك وملاحظاتك تبقى على هاتفك فقط؛ ولا يمكننا رؤيتها. لا تخرج أي معلومة من هاتفك إلا إذا احتاج إليها أمر تريد القيام به، وقد ذكرنا كل الحالات أدناه واحدة واحدة. لا تصل إلى خادمنا معلومة عن عبادتك إلا في حالة واحدة: إذا أنشأت ختمة مشتركة أو انضممت إليها، فتصل بيانات تلك الختمة (أدناه). وفيما عدا ذلك لا نجمع أي معلومة عن عبادتك ولا نحتفظ بها ولا نشاركها مع أحد.</p>
 
 <h3>ما يبقى على هاتفك</h3>
 <p>هذه تُحفظ على هاتفك فقط، ولا تُرسل إلينا ولا إلى أي خادم آخر:</p>
 <ul>
-  <li>تقدّمك في الختمة، والصفحة التي وصلت إليها، وختماتك السابقة</li>
+  <li>تقدّمك في الختمة، والصفحة التي وصلت إليها، وختماتك السابقة (الختمة المشتركة أدناه)</li>
   <li>تقدّمك في آية اليوم، والآيات التي قرأتها، وسلسلتك وإحصاءاتك</li>
   <li>قائمتي، ومفضّلتك، وملاحظاتك، وعلاماتك</li>
   <li>إعداداتك (المظهر، حجم الخط، الترجمة، القارئ، خيارات الإشعارات)</li>
@@ -376,21 +442,32 @@
   <li><strong>تقارير الأعطال:</strong> إذا توقف التطبيق فجأة، فقد ينشئ Android تقريرًا تقنيًا بدون اسمك ويرسله إلى Google Play (حسب إعدادات هاتفك). ونحن نرى هذه التقارير مجمّعة فقط، ولإصلاح الأخطاء فقط.</li>
 </ul>
 
+<h3>الختمة المشتركة</h3>
+<p>الختمة المشتركة ختمة يتقاسم أجزاءها الثلاثين من لديهم رابطها. ما يلي لا ينطبق إلا إذا أنشأت ختمة مشتركة أو انضممت إليها أو فتحت رابطها.</p>
+<ul>
+  <li><strong>ما يُحفظ على الخادم:</strong> اسم الختمة، واسمك المستعار، والأجزاء التي أخذتها وهل قُرئت، ولغة الختمة وتواريخها. يرى اسم الختمة والأسماء المستعارة كل من لديه الرابط. وقد يحمل اسم ختمة أُنشئت لذكرى شخص اسمه. لست مضطرًّا إلى كتابة اسمك الحقيقي.</li>
+  <li><strong>الحدود وإساءة الاستخدام:</strong> من أجل الحدود اليومية نحتفظ ببصمة SHA-256 مملّحة لعنوانك على الإنترنت (IP)، وعند إنشاء ختمة ببصمة معرّف تثبيت التطبيق. لا يُحفظ العنوان ولا المعرّف نفساهما، وتُحذف هذه البصمات في اليوم التالي. وإذا أبلغت عن ختمة غير لائقة بقيت بصمة عنوان IP الخاص بك حتى تُحذف تلك الختمة.</li>
+  <li><strong>المفاتيح:</strong> تُحفظ على هاتفك (وعلى الويب في متصفحك) مفاتيح عشوائية تثبت أن الجزء أو الختمة لك؛ ولا يحفظ الخادم إلا بصماتها. وإذا انضممت من صفحة الويب فلا يحفظ متصفحك إلا مفتاح المشارك وآخر اسم مستعار كتبته وموافقتك على شروط الاستخدام.</li>
+  <li><strong>مدة الحفظ والحذف:</strong> تُغلق الختمة بعد 40 يومًا من إنشائها، أو بعد 7 أيام من إتمامها (47 يومًا على الأكثر)، ثم تُحذف في التنظيف اليومي. وقد تبقى في النسخ الاحتياطي التلقائي لدى مزوّد خادمنا 7 أيام أخرى على الأكثر. ويستطيع منشئها حذفها في أي وقت؛ ويستطيع المشارك ترك جزئه ما دامت الختمة لم تكتمل.</li>
+  <li><strong>المعالِج:</strong> يعمل خادمنا على Cloudflare؛ وقاعدة البيانات في أوروبا الغربية. وتعالج Cloudflare هذه البيانات نيابة عنا.</li>
+  <li><strong>التثبيت من صفحة الويب:</strong> زر "ثبّت التطبيق" في صفحة الختمة المشتركة يمرّر رمز الختمة إلى Google Play. وعند أول تشغيل يقرأ التطبيق مرة واحدة معلومات مصدر التثبيت من Play ليبحث عن هذا الرمز. ما يُقرأ يبقى على هاتفك ولا يُرسل إلينا.</li>
+</ul>
+
 <h3>الإعلانات</h3>
 <p>لا توجد إعلانات في التطبيق حاليًا. وإذا قررنا عرض الإعلانات، فسنحدّث هذه الصفحة والمعلومات في المتجر قبل ذلك.</p>
 
 <h3>الإشعارات</h3>
-<p>تُجدول إشعارات الصلاة ورمضان والمناسبات على هاتفك؛ ولا تُرسل أي معلومة إلى أي مكان من أجل ذلك.</p>
+<p>تُجدول إشعارات الصلاة ورمضان والمناسبات على هاتفك؛ ولا تُرسل أي معلومة إلى أي مكان من أجل ذلك. ولإخبارك باكتمال ختمة مشتركة يسأل التطبيق خادمنا عن حالتها من حين إلى آخر؛ ولا يُرسل في ذلك إلا رمز الختمة.</p>
 
 <h3>الأطفال</h3>
 <p>تطبيق Ayet مناسب لكل الأعمار، ولا يطلب من أحد عمره ولا هويته.</p>
 
 <h3>الحذف</h3>
-<p>حذف التطبيق يحذف كل بيانات Ayet من هاتفك. أما الملف الذي حفظته بزر "نسخ احتياطي" والصور التي شاركتها فتبقى على هاتفك؛ ويمكنك حذفها بشكل منفصل إن أردت. وإذا كان النسخ الاحتياطي في Android مفعّلًا، فقد تعود معلوماتك من نسخة Google الاحتياطية عند إعادة تثبيت التطبيق. لا يوجد لدينا حساب ولا سجل محفوظ باسمك. وإذا كان لديك طلب بخصوص أسئلتك للمرشد، فاكتب إلينا.</p>
+<p>حذف التطبيق يحذف كل بيانات Ayet من هاتفك. أما الملف الذي حفظته بزر "نسخ احتياطي" والصور التي شاركتها فتبقى على هاتفك؛ ويمكنك حذفها بشكل منفصل إن أردت. وإذا كان النسخ الاحتياطي في Android مفعّلًا، فقد تعود معلوماتك من نسخة Google الاحتياطية عند إعادة تثبيت التطبيق. لا نحتفظ بأي حسابات. وحذف التطبيق لا يحذف بيانات الختمة المشتركة على الخادم: اترك جزءك أو احذف الختمة التي أنشأتها أولًا؛ وإلا فإنها تُحذف تلقائيًّا خلال المدة المذكورة أعلاه. وإذا أردت حذف ختمة مشتركة فأرسل إلينا رمزها بالبريد الإلكتروني. وإذا كان لديك طلب بخصوص أسئلتك للمرشد، فاكتب إلينا.</p>
 
 <h3>التغييرات والتواصل</h3>
 <p>إذا تغيّرت هذه الصفحة فسنكتب تاريخ التحديث. لأسئلتك: <a href="mailto:brktobrk@hotmail.com" dir="ltr">brktobrk@hotmail.com</a></p>
-<p>آخر تحديث: 10 ديسمبر 2026</p>
+<p>آخر تحديث: 24 ديسمبر 2026</p>
 <p class="top"><a href="#">↑</a></p>
 </section>
 </main>
