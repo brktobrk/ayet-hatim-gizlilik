@@ -13,5 +13,12 @@
   },
   "campaign": {
     "listen_gift": true
+  },
+  "ads_enabled": false,
+  "support_card": {
+    "enabled": false,
+    "first_after_active_days": 14,
+    "interval_days": 30,
+    "max_per_year": 4
   }
 }
